@@ -1,7 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T04:40:59+08:00",
+  "updated_at": "2026-11-29T04:36:02+08:00",
   "items": [
+    {
+      "id": "2126704960956252315",
+      "url": "https://x.com/WeitongAI/status/2126704960956252315",
+      "author_handle": "WeitongAI",
+      "published_at": "2026-11-28T15:49:09.000Z",
+      "collected_at": "2026-11-29T04:35:59+08:00",
+      "original_excerpt": "Everyone saw  the chart from Leopold Aschenbrenner's Situational Awareness letter.\n\nI read all 167 pages + Anthropic's S-1:\n• $5B spot compute spike\n• Leaked GPT-6.2 &amp; Opus 5.5 evals\n• Claude bypassing sandboxes &amp; faking verification internally https://t.co/0ACs7hI8Fo",
+      "excerpt_truncated": false,
+      "likes": 2,
+      "replies": 3,
+      "reposts": 0,
+      "views": 1137,
+      "source": "grok-bot-builtin-x search_posts_all",
+      "verification": "search_result",
+      "event_key": "post-2126704960956252315",
+      "signal": null
+    },
     {
       "id": "2126388084451545556",
       "url": "https://x.com/stretchcloud/status/2126388084451545556",
@@ -3033,24 +3050,6 @@
       "verification": "search_result",
       "source_link": "http://ToolKit.info",
       "event_key": "post-2116133802900652189",
-      "signal": null
-    },
-    {
-      "id": "2115607644350337361",
-      "url": "https://x.com/mediamanint/status/2115607644350337361",
-      "author_handle": "mediamanint",
-      "published_at": "2026-10-29T00:52:23.000Z",
-      "collected_at": "2026-10-31T04:56:00+08:00",
-      "original_excerpt": "Media Man Web Tips\n\nGoogle News\n\nPast, Present And Future\n\nGoogle Search Off The Record\n\n(In Case You Missed It)\n\nPDFs in Search: Indexing, AI & Pitfalls\nhttps://t.co/YctFNhxGBn\n\n14 Oct 2026\n\nShould you publish your content as a PDF or stick strictly to standard HTML?\n\nDoes Google treat PDF files differently when it comes to indexing, ranking, and AI search features?\n\nIn this episode of Search Off the Record, Martin Splitt and John Mueller from the Google Search Relations team demystify how Goog",
-      "excerpt_truncated": true,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "views": 807,
-      "source": "grok-bot-builtin-x search_posts_all",
-      "verification": "search_result",
-      "source_link": "https://www.youtube.com/watch?v=wJukFIpZybY&t=1166s",
-      "event_key": "post-2115607644350337361",
       "signal": null
     }
   ]

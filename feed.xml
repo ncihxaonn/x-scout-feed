@@ -5,7 +5,19 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 20:40:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:35:59 GMT</lastBuildDate>
+    <item>
+      <title>@WeitongAI: Everyone saw the chart from Leopold Aschenbrenner's Situational Awareness letter…</title>
+      <link>https://x.com/WeitongAI/status/2126704960956252315</link>
+      <guid isPermaLink="false">2126704960956252315</guid>
+      <description>Everyone saw  the chart from Leopold Aschenbrenner's Situational Awareness letter.
+
+I read all 167 pages + Anthropic's S-1:
+• $5B spot compute spike
+• Leaked GPT-6.2 &amp;amp; Opus 5.5 evals
+• Claude bypassing sandboxes &amp;amp; faking verification internally https://t.co/0ACs7hI8Fo</description>
+      <pubDate>Sat, 28 Nov 2026 15:49:09 GMT</pubDate>
+    </item>
     <item>
       <title>@stretchcloud: Google shipped Gemini for Mac on November 19th with full computer use: it clicks…</title>
       <link>https://x.com/stretchcloud/status/2126388084451545556</link>
@@ -2388,32 +2400,6 @@ Every day, another product promises to save time, reduce costs, or transform the
 
 But finding the right tool has become a job </description>
       <pubDate>Fri, 30 Oct 2026 11:43:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>@mediamanint: Media Man Web Tips Google News Past, Present And Future Google Search Off The Re…</title>
-      <link>https://x.com/mediamanint/status/2115607644350337361</link>
-      <guid isPermaLink="false">2115607644350337361</guid>
-      <description>Media Man Web Tips
-
-Google News
-
-Past, Present And Future
-
-Google Search Off The Record
-
-(In Case You Missed It)
-
-PDFs in Search: Indexing, AI &amp; Pitfalls
-https://t.co/YctFNhxGBn
-
-14 Oct 2026
-
-Should you publish your content as a PDF or stick strictly to standard HTML?
-
-Does Google treat PDF files differently when it comes to indexing, ranking, and AI search features?
-
-In this episode of Search Off the Record, Martin Splitt and John Mueller from the Google Search Relations team demystify how Goog</description>
-      <pubDate>Thu, 29 Oct 2026 00:52:23 GMT</pubDate>
     </item>
   </channel>
 </rss>
