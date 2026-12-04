@@ -5,7 +5,123 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:36:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:38:29 GMT</lastBuildDate>
+    <item>
+      <title>@teedubya: BE CAREFUL!! New York just asked how anyone proves you told your AI agent yes. W…</title>
+      <link>https://x.com/teedubya/status/2128926428934647823</link>
+      <guid isPermaLink="false">2128926428934647823</guid>
+      <description>BE CAREFUL!!  New York just asked how anyone proves you told your AI agent yes. 
+
+Wells Fargo already answered the flip side: until you tell the bank you fired it, the agent's tab is yours. https://t.co/si19xx3HM5</description>
+      <pubDate>Fri, 04 Dec 2026 18:56:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>@trianglehealthx: Dr. Ben Creelan, a thoracic oncologist at Moffitt Cancer Center, on the first th…</title>
+      <link>https://x.com/trianglehealthx/status/2128897585175818356</link>
+      <guid isPermaLink="false">2128897585175818356</guid>
+      <description>Dr. Ben Creelan, a thoracic oncologist at Moffitt Cancer Center, on the first thing to check when your tumor's biomarker report comes back.
+
+“Did we actually get enough tissue from this result to actually do everything that it said? If you see the word QNS anywhere in the report, that is a red flag that it may need to be done or a new biopsy may need to be done or maybe a blood-based test needs to be done.”
+
+That's Dr. Creelan (@BenCreelan) of @MoffittNews, who treats lung cancer and runs clinic</description>
+      <pubDate>Fri, 04 Dec 2026 17:01:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>@datadogdevs: This week we got ship done (13 to be exact) → cut AI spend with smarter routing…</title>
+      <link>https://x.com/datadogdevs/status/2128873166751650236</link>
+      <guid isPermaLink="false">2128873166751650236</guid>
+      <description>This week we got ship done (13 to be exact) → cut AI spend with smarter routing and budgets, catch cost and quality issues in your agents before they add up, and we open-sourced our own PostgreSQL proxy. Plus 10 more 👇 
+
+- AI Gateway is live: one endpoint for @AnthropicAI, @OpenAI, @AWS Bedrock, @Azure, @Google Vertex, and more, with budgets and automatic fallback built in.
+
+- Bits Autonomous Operations is live: it triages, investigates, and runs an approved fix within your guardrails. Scout 1.0</description>
+      <pubDate>Fri, 04 Dec 2026 15:24:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>@techiuniverse: The company with 300 AI agents will not win because it has more bots. It will wi…</title>
+      <link>https://x.com/techiuniverse/status/2128867464415191413</link>
+      <guid isPermaLink="false">2128867464415191413</guid>
+      <description>The company with 300 AI agents will not win because it has more bots. It will win because every agent has an owner, scoped permissions, audit logs, approval gates, and a kill switch. The future of work is not automation. It is governed autonomy. https://t.co/W81DE0Tdf2</description>
+      <pubDate>Fri, 04 Dec 2026 15:02:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>@jimmy_voxel51: Join us Jan 21 for the monthly AI, ML and Computer Vision Meetup. Register for t…</title>
+      <link>https://x.com/jimmy_voxel51/status/2128866989263225037</link>
+      <guid isPermaLink="false">2128866989263225037</guid>
+      <description>Join us Jan 21 for the monthly AI, ML and Computer Vision Meetup. Register for the Zoom: https://t.co/RyPKJxB8uF
+
+Talks will include:
+
+* Verifier-Gated Generative Tutoring: When the LLM Writes Lessons but Never Decides Mastery - Animesh Alang at SlugAI (UC Santa Cruz)
+
+* Can an Open-Weight Model Power a Physical AI Agent? Serving Gemma 4 on Google TPUs with Voxel51 - Adonai Vera at Voxel51
+
+* Building CAD for Machine Intelligence: The Future of AI-Driven Engineering - Debao Huang at Spectral Lab</description>
+      <pubDate>Fri, 04 Dec 2026 15:00:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>@jonson_coder: 🚨 GOOGLE JUST DROPPED A 9-PAGE PDF THAT COULD CHANGE HOW WE BUILD AI AGENTS. One…</title>
+      <link>https://x.com/jonson_coder/status/2128859947387752715</link>
+      <guid isPermaLink="false">2128859947387752715</guid>
+      <description>🚨 GOOGLE JUST DROPPED A 9-PAGE PDF THAT COULD CHANGE HOW WE BUILD AI AGENTS.
+
+One simple formula explains everything:
+
+Agent = Model + Harness
+
+Same AI model. Same task. Different setup.
+
+The result? A performance jump of 44 points.
+
+This is why the same AI can feel incredibly smart in one workflow and completely useless in another.
+
+The secret isn't always a better model. It's the system built around it.
+
+Here are the 6 building blocks of Harness Engineering:
+
+1 → Rules: Persistent instructions</description>
+      <pubDate>Fri, 04 Dec 2026 14:32:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>@read__the__diff: Who's shipping something this week? 🚀 I'd like to #connect with people into: 📈 S…</title>
+      <link>https://x.com/read__the__diff/status/2128842465452904820</link>
+      <guid isPermaLink="false">2128842465452904820</guid>
+      <description>Who's shipping something this week? 🚀
+
+I'd like to #connect with people into:
+
+📈 SaaS: profitable from day one
+🔒 Security: secure by design, calm when incidents hit
+🧩 Open source: maintainers and first-time contributors
+⚙️ Backend &amp; infra: Postgres, queues, on-call
+
+I share what I learn building my side projects. Coming soon: lessons from launching 3 products in AI, profitability, security and automation.
+
+If you're building something in these spaces, drop it below. I'd love to see it and connec</description>
+      <pubDate>Fri, 04 Dec 2026 13:22:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>@Pradeep891730: FROM DETERMINISTIC SOFTWARE REPOSITORY GENERATION TO RL ENVIRONMENTS, VERIFIABLE…</title>
+      <link>https://x.com/Pradeep891730/status/2128836731663253922</link>
+      <guid isPermaLink="false">2128836731663253922</guid>
+      <description>FROM DETERMINISTIC SOFTWARE REPOSITORY GENERATION TO RL ENVIRONMENTS, VERIFIABLE CODING TASKS AND LONG-HORIZON AI AGENT TRACES — ONE CONNECTED SOFTWARE ENGINEERING AI TRAINING ECOSYSTEM.
+
+At Xpert Systems Inc., we develop enterprise-scale software repositories using human-written deterministic Python generators, without relying on LLMs for source code generation.
+
+Our software repository portfolio includes 11 enterprise-scale COBOL repositories containing 11.57 million lines of code and three FO</description>
+      <pubDate>Fri, 04 Dec 2026 13:00:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>@mardehaym: If you're a founder or CFO thinking about vibe-coding a custom ERP or CRM this y…</title>
+      <link>https://x.com/mardehaym/status/2128833754059997408</link>
+      <guid isPermaLink="false">2128833754059997408</guid>
+      <description>If you're a founder or CFO thinking about vibe-coding a custom ERP or CRM this year so you can cancel your SaaS bills, I beg you to stop right there.
+
+Every week someone sees a viral post saying "software is dead" and asks me if they should replace NetSuite or Salesforce with an AI-built internal app.
+
+Look, generating a slick interface is cheap now. You can build a screen in a weekend. What nobody prices in is owning a system of record for the next five years. Tax edge cases, audit trails, role</description>
+      <pubDate>Fri, 04 Dec 2026 12:48:13 GMT</pubDate>
+    </item>
     <item>
       <title>@0xkyliekim: A 5-second generation limit doesn't have to be a limitation for AI filmmaking Th…</title>
       <link>https://x.com/0xkyliekim/status/2128584627464081749</link>
@@ -2258,52 +2374,6 @@ A question keeps coming up: "Which Claude should I use?" The model picker now sh
 
 That habit costs you. It burns through your usage limit faster, it makes simple jobs slower, and on the API it multiplies your bill. So I read the official Anthropic pages (pricing, model docs, help center, Claude Code docs, Clau</description>
       <pubDate>Thu, 05 Nov 2026 03:42:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>@mazinmagdii: Learn AI Engineering by building real things. Explore Python, LLMs, RAG, AI Agen…</title>
-      <link>https://x.com/mazinmagdii/status/2118008048774230303</link>
-      <guid isPermaLink="false">2118008048774230303</guid>
-      <description>Learn AI Engineering by building real things.
-
-Explore Python, LLMs, RAG, AI Agents, MCP, and more with interactive lessons and hands-on labs.
-
-New: Vibe Coding!
-
-First 5 lessons free.
-
-Lifetime: $69 | Yearly: $49 | Monthly: $9
-https://t.co/8BmNuqMcQA https://t.co/Hd4cCWywia</description>
-      <pubDate>Wed, 04 Nov 2026 15:50:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>@FanofAITech: I'm sure that 90% people are just vibe coding on Claude Code Only 10% of people…</title>
-      <link>https://x.com/FanofAITech/status/2117963378463535144</link>
-      <guid isPermaLink="false">2117963378463535144</guid>
-      <description>I'm sure that 90% people are just vibe coding on Claude Code 
-
-Only 10% of people on this planet uses Claude code very constructively 
-
-Here is the list of task that that 10% people stick on to
-
-↓↓
-
-Those tasks are ranked from toughest to easiest
-
-The ranking is my own judgment of setup effort and skill needed
-
-The list is focused on features most users never touch.
-
-1: Dynamic workflows - these are like hiring a whole audit team instead of one person. Claude writes a script that sends dozens or</description>
-      <pubDate>Wed, 04 Nov 2026 12:53:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>@stretchcloud: Five megabytes. That's the installer size for Mercury Desktop, an open source AI…</title>
-      <link>https://x.com/stretchcloud/status/2117812074680389690</link>
-      <guid isPermaLink="false">2117812074680389690</guid>
-      <description>Five megabytes. That's the installer size for Mercury Desktop, an open source AI agent app that shipped this week for macOS, Windows, and Linux, built on Tauri instead of Electron. Compare that to a typical AI chat desktop app, which bundles an entire Chromium instance and routinely lands between 150 and 300MB, then forgets every bit of context the moment you close it.
-
-The size gap isn't cosmetic. Tauri wraps the operating system's own webview instead of shipping Chromium inside every install, </description>
-      <pubDate>Wed, 04 Nov 2026 02:52:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
