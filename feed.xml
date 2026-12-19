@@ -5,7 +5,75 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:38:18 GMT</lastBuildDate>
+    <item>
+      <title>@SalehAlmenawer: Inside Anthropic, AI agents compressed a full month of their work into under 4 h…</title>
+      <link>https://x.com/SalehAlmenawer/status/2134353812328419715</link>
+      <guid isPermaLink="false">2134353812328419715</guid>
+      <description>Inside Anthropic, AI agents compressed a full month of their work into under 4 hours. That's a preview of what 1 person running AI agents can now do to a normal workweek.
+
+Here's the 195x data, why most people use AI wrong, and 5 workflows you can run. https://t.co/9PAjtlucfu</description>
+      <pubDate>Sat, 19 Dec 2026 18:22:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>@shashib: After any new job announcement on LinkedIn, phishing emails often land in the wo…</title>
+      <link>https://x.com/shashib/status/2134342004528001480</link>
+      <guid isPermaLink="false">2134342004528001480</guid>
+      <description>After any new job announcement on LinkedIn, phishing emails often land in the work inbox within days because corporate email formats are easy to guess. Two 2026 studies show AI agents can now turn a guessed email into a detailed personal pretext for $16.
+
+In the December preprint "AI Agents Enable Mass Profiling," researchers hired three private investigators across seven consenting volunteers. The investigators reached a 55% average score in four hours and 15 minutes at $284 per run. Using only</description>
+      <pubDate>Sat, 19 Dec 2026 17:36:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>@ai_chip_expert: We recently updated the a2sys website, and I’d like to share a little more about…</title>
+      <link>https://x.com/ai_chip_expert/status/2134325798878486564</link>
+      <guid isPermaLink="false">2134325798878486564</guid>
+      <description>We recently updated the a2sys website, and I’d like to share a little more about what we’ve been working on!
+
+🌐 https://t.co/zq4dJksArt
+
+Introducing Agent Studio
+
+One of the questions we’ve been thinking about at a2sys is how we can systematically improve AI agents as they perform increasingly complex and long-running tasks.
+
+Building an AI agent is becoming easier. Understanding why it fails, identifying what needs to change, and verifying whether those changes actually improve its performance </description>
+      <pubDate>Sat, 19 Dec 2026 16:31:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>@LilithDatura: The last one and then I’m done. “They aren't really contradicting you. Both find…</title>
+      <link>https://x.com/LilithDatura/status/2134324270742560956</link>
+      <guid isPermaLink="false">2134324270742560956</guid>
+      <description>The last one and then I’m done. “They aren't really contradicting you. Both findings support your point, but they draw the conclusion one layer too high.
+
+What they're saying:
+
+Evron and the Cloud Security Alliance paper make a tool-level argument. The paper predicts that ARTEX artifacts will age quickly, because new frameworks keep appearing, and within months, a prompt is predicted to replace the need for these frameworks. 
+
+Their conclusion is to plan for the class rather than chase the name.</description>
+      <pubDate>Sat, 19 Dec 2026 16:25:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>@klarfortapp: So Google Finance finally made it to iPhone. It only took them 145 days after us…</title>
+      <link>https://x.com/klarfortapp/status/2134300708497399977</link>
+      <guid isPermaLink="false">2134300708497399977</guid>
+      <description>So Google Finance finally made it to iPhone. It only took them 145 days after us.
+
+We launched KlarFort on July 25, 2026. Google Finance showed up on iPhone on December 17, 2026. Count it yourself. That is 145 days of people tracking their whole financial life with us while Google was still getting ready.
+
+And honestly, even now that it is here, I still would not touch it. Here is why.
+
+Google Finance is a stock app. It is good at stock app things. Live prices, watchlists, charts, market news. I</description>
+      <pubDate>Sat, 19 Dec 2026 14:51:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>@MirzaAamir: Interactive 3D web apps normally cost $10K–$35K and take a month. Yesterday Goog…</title>
+      <link>https://x.com/MirzaAamir/status/2134290316337516793</link>
+      <guid isPermaLink="false">2134290316337516793</guid>
+      <description>Interactive 3D web apps normally cost $10K–$35K and take a month.
+
+Yesterday Google dropped Gemini Helium ($1.50/$7.50 per 1M). Here's the 7-prompt Godot 4.8 MCP pipeline for turning NASA's real Perseverance 3D model into a playable Mars explorer https://t.co/W9YFA1peFA</description>
+      <pubDate>Sat, 19 Dec 2026 14:10:39 GMT</pubDate>
+    </item>
     <item>
       <title>@In4mationOverld: 🔥 2026: A HUMAN INCIDENT REPORT An end-of-year roast by ChatGPT (@ChatGPTapp) A…</title>
       <link>https://x.com/In4mationOverld/status/2134008217344639270</link>
@@ -2051,49 +2119,6 @@ But what if you want to explain how your product works? Visualize a complex AI s
 
 That's where Claude Code </description>
       <pubDate>Fri, 20 Nov 2026 05:44:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>@mentalium_: Microsoft quietly dropped one of the CLEANEST FREE AI agent courses on GitHub Bu…</title>
-      <link>https://x.com/mentalium_/status/2123446595286860200</link>
-      <guid isPermaLink="false">2123446595286860200</guid>
-      <description>Microsoft quietly dropped one of the CLEANEST FREE AI agent courses on GitHub
-
-Building AI agents is the skill companies are hiring for right now
-
-18 lessons. Real code. Design patterns. Tool use. Agentic RAG. Multi-agent systems. Memory. Context engineering. Production https://t.co/CNRUmvpfQG https://t.co/awBH8lxOH1</description>
-      <pubDate>Thu, 19 Nov 2026 16:01:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>@pauliusztin_: Want a fast way to find the best open-source LLMs to run locally on your Mac? Me…</title>
-      <link>https://x.com/pauliusztin_/status/2123408456979820933</link>
-      <guid isPermaLink="false">2123408456979820933</guid>
-      <description>Want a fast way to find the best open-source LLMs to run locally on your Mac?
-
-Meet MLX Model Scout...
-
-It's an open-source MCP server built by Michael Hannecke as his capstone project for our Agent Engineering course.
-
-He built this because he noticed there are thousands of https://t.co/yrGAGW2xZ9</description>
-      <pubDate>Thu, 19 Nov 2026 13:30:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>@penuel_dem: Hi, I'm 18, Penuel by name, still in school, skipped classes, pulled late nights…</title>
-      <link>https://x.com/penuel_dem/status/2123344392253558969</link>
-      <guid isPermaLink="false">2123344392253558969</guid>
-      <description>Hi, I'm 18, Penuel by name, still in school, skipped classes, pulled late nights, got sick along the way — and I'm still building.
-
-Allow me to introduce myself. 🧵
-
-2024. Fresh out of secondary school. 16 y/o.
-
-I didn't want to just exist after school — I wanted to build something that solves a real problem for a real person somewhere in the world.
-
-Asked ChatGPT for ideas. It gave me a list. I picked invoicing.
-
-I didn't know how to code.
-
-My brother introduced me to AI-assisted development. Co</description>
-      <pubDate>Thu, 19 Nov 2026 09:15:27 GMT</pubDate>
     </item>
   </channel>
 </rss>
