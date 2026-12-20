@@ -5,7 +5,58 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:38:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:41:02 GMT</lastBuildDate>
+    <item>
+      <title>@StaticRobot: Vibe coding gets you to launch fast. Basic security for new founders: 7 easy sec…</title>
+      <link>https://x.com/StaticRobot/status/2134711836184588519</link>
+      <guid isPermaLink="false">2134711836184588519</guid>
+      <description>Vibe coding gets you to launch fast. Basic security for new founders: 7 easy security mistakes that leak API keys and user data in AI apps, plus a 15-minute pre-launch check. Nothing is unbreakable. Stop being the easy target. https://t.co/zzoT0QzscJ</description>
+      <pubDate>Sun, 20 Dec 2026 18:05:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>@AtheerUp: GPT-6.3 Astra Beats Claude Fable and Gemini 4 on 7 of 9 Tests at a Fraction of t…</title>
+      <link>https://x.com/AtheerUp/status/2134676216665854403</link>
+      <guid isPermaLink="false">2134676216665854403</guid>
+      <description>GPT-6.3 Astra Beats Claude Fable and Gemini 4 on 7 of 9 Tests at a Fraction of the Cost. Here Is How to Actually Use It https://t.co/51OQp4xTnh</description>
+      <pubDate>Sun, 20 Dec 2026 15:44:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>@Tom75921632: If you're building AI agents or just getting serious about X from zero, come say…</title>
+      <link>https://x.com/Tom75921632/status/2134665489859428439</link>
+      <guid isPermaLink="false">2134665489859428439</guid>
+      <description>If you're building AI agents or just getting serious about X from zero, come say hi 🤝
+
+I'm 42, 17 years in tech, still here after 3 big tech roles.
+Currently building AI agent tools (rebuilt Keep3 with GPT-6.3) while applying the exact growth lessons from Max’s “0 to 136k in 9</description>
+      <pubDate>Sun, 20 Dec 2026 15:01:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>@Jaimo222: A spending limit can stop an AI agent from using more money than it should. But…</title>
+      <link>https://x.com/Jaimo222/status/2134663792436908174</link>
+      <guid isPermaLink="false">2134663792436908174</guid>
+      <description>A spending limit can stop an AI agent from using more money than it should. But it cannot tell you whether the money was spent on the right things.
+
+For example, imagine I launch an agent to manage a research budget. Its Genesis Prompt says it should only spend from its treasury https://t.co/Gf7qc9DQ0K</description>
+      <pubDate>Sun, 20 Dec 2026 14:54:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>[muse-glimmer] @jarmotuisk: Anthropic will block LLM pretraining research on its next Opus model, sparking i…</title>
+      <link>https://x.com/jarmotuisk/status/2134527572813676703</link>
+      <guid isPermaLink="false">2134527572813676703</guid>
+      <description>Anthropic will block LLM pretraining research on its next Opus model, sparking immediate pushback from open-source researchers. Also in tonight's AI Signal: Meta's 30B Muse Glimmer 1.5, Prime Intellect's INTELLECT-4, self-hosted Claude agents https://t.co/3WoABUOrtz</description>
+      <pubDate>Sun, 20 Dec 2026 05:53:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>@infrasuite: BREAKING: If you sell commercial furniture, AV and IT cabling, security systems,…</title>
+      <link>https://x.com/infrasuite/status/2134409214848028750</link>
+      <guid isPermaLink="false">2134409214848028750</guid>
+      <description>BREAKING: If you sell commercial furniture, AV and IT cabling, security systems, signage, commercial cleaning or construction staffing, 5,373 projects over $100,000 in Chicago logged $10.51 billion in 2026 building permits.
+
+Chicago's Department of Buildings updated the live permit feed yesterday on Dec 18th with permits through Dec 17th. The list includes 2,962 major renovations worth $4.39 billion and 1,013 new builds worth $4.40 billion.
+
+Whether you're a commercial fit-out vendor, AV integra</description>
+      <pubDate>Sat, 19 Dec 2026 22:03:06 GMT</pubDate>
+    </item>
     <item>
       <title>@SalehAlmenawer: Inside Anthropic, AI agents compressed a full month of their work into under 4 h…</title>
       <link>https://x.com/SalehAlmenawer/status/2134353812328419715</link>
@@ -1978,147 +2029,6 @@ Prompts → Fable 5.2 → Memory → Skills → MCP → A Trading Desk You Own Y
 my desk:
 → Fable 5.2 reads the macro an</description>
       <pubDate>Sat, 21 Nov 2026 14:02:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>@michwirantono: AI agents won't recommend what they can build. I talked about this on @TheMicrod…</title>
-      <link>https://x.com/michwirantono/status/2123876312053960908</link>
-      <guid isPermaLink="false">2123876312053960908</guid>
-      <description>AI agents won't recommend what they can build.
-
-I talked about this on @TheMicrodoseAI 🎙️
-
-Researchers asked an agent to replace one of the most popular JavaScript libraries, Lodash, with its own code.
-
-It worked in 16 of 20 projects: every test still passed.
-
-In the other 4, its code broke tests. Those projects relied on features like deep cloning, which makes exact copies of complex data.
-
-Same product, two outcomes. The difference was how difficult its functionality was to replicate.
-
-So ever</description>
-      <pubDate>Fri, 20 Nov 2026 20:29:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>@MaryamMiradi: 🛠️🧭 I went down the AI Agent Harness Engineering rabbit hole. If you are buildin…</title>
-      <link>https://x.com/MaryamMiradi/status/2123875734305345575</link>
-      <guid isPermaLink="false">2123875734305345575</guid>
-      <description>🛠️🧭 I went down the AI Agent Harness Engineering rabbit hole.
-
-If you are building AI Agents, you have probably seen this:
-Agents that stop before finishing, repeat the same failed tool calls, lose context halfway through a task, or confidently tell you the code works without running a single test.
-
-I came across LangChain's research showing how they improved their coding agent from 52.8% to 66.5% on Terminal-Bench 2.0.
-
-They moved from outside the Top 30 to the Top 5 without changing the LLM.
-
-</description>
-      <pubDate>Fri, 20 Nov 2026 20:26:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>@LLMERDOTCOM: agent infra · week of November 16 broke → Google's threat intel group says a sus…</title>
-      <link>https://x.com/LLMERDOTCOM/status/2123854531402612937</link>
-      <guid isPermaLink="false">2123854531402612937</guid>
-      <description>agent infra · week of November 16
-
-broke
-→ Google's threat intel group says a suspected Russian-speaking operator used an AI agent to diff security patches, write working exploits and run them with no human in the loop, then steal data from victims. Google calls it a first
-→ two releases of Microsoft's agent-framework package on PyPI shipped a credential stealer on November 17. the second one went up after PyPI had already quarantined the first
-
-shipped
-→ LangChain put LangSmith Tool Gateway in </description>
-      <pubDate>Fri, 20 Nov 2026 19:02:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>@AskTolik: Today in Grok Bot news 🤖 Eight people who shared what they built, automated or l…</title>
-      <link>https://x.com/AskTolik/status/2123834559204655295</link>
-      <guid isPermaLink="false">2123834559204655295</guid>
-      <description>Today in Grok Bot news 🤖
-
-Eight people who shared what they built, automated or learned with @bot in the last 24 hours:
-
-1. Costa Kapothanasis: after emails to Ohio BWC never got a workers' comp Letter ID and a fine arrived, Grok Bot called the bureau, got the ID, paid the invoice with the fine, and sent back a recording of the call. The woman on the line had no idea she was talking to Grok Bot.
-
-2. Jenny Marquis: missing the bottoms to a bikini top she'd found on vacation, her Fashion Stylist b</description>
-      <pubDate>Fri, 20 Nov 2026 17:43:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>@arnaudmercier: &lt;iframe id="noa-web-audio-player" style="border: none" src="https://t.co/nQ0jzbX…</title>
-      <link>https://x.com/arnaudmercier/status/2123804574309892334</link>
-      <guid isPermaLink="false">2123804574309892334</guid>
-      <description>&lt;iframe id="noa-web-audio-player" style="border: none" src="https://t.co/nQ0jzbX6w1" width="100%" height="110px"&gt;&lt;/iframe&gt;                                                                                                                                                                                                                                                                                                                        
-
-&lt;p class="wp-block-paragraph"&gt;The race to build ever larger AI m</description>
-      <pubDate>Fri, 20 Nov 2026 15:44:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>@arthur_win8: GROK BUILD Updated 2026-11-20 Sources: official xAI Build docs + xAI CLI page +…</title>
-      <link>https://x.com/arthur_win8/status/2123771746625187936</link>
-      <guid isPermaLink="false">2123771746625187936</guid>
-      <description>GROK BUILD
-Updated 2026-11-20
-Sources: official xAI Build docs + xAI CLI page + your Grok Build bookmark folder (353 posts)
-WHAT NEW TODAY
-- 3 new Grok Build bookmarks.
-- Grok Build v1.0.87 (Nov 15 post): the MCP panel in minimal mode now has search, the full action hints and interactive forms. Typing on a permission card sends your text to the model as feedback instead of changing the selected row. Dragging to select text skips collapsed tool calls and the turn summary, so copies hold only the </description>
-      <pubDate>Fri, 20 Nov 2026 13:33:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>@ContextQa: You don't have to start with Selenium to get into test automation. ContextQA Ess…</title>
-      <link>https://x.com/ContextQa/status/2123770892786245833</link>
-      <guid isPermaLink="false">2123770892786245833</guid>
-      <description>You don't have to start with Selenium to get into test automation.
-
-ContextQA Essentials on Udemy covers web, mobile on real devices, API and AI-powered testing, with self-healing tests and failure analysis. Short lessons, building from day one.
-
-Course link below. https://t.co/ookpKw6mvn</description>
-      <pubDate>Fri, 20 Nov 2026 13:30:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>@read__the__diff: Who's shipping something this week? 🚀 I'd like to #connect with people into: 🤖 A…</title>
-      <link>https://x.com/read__the__diff/status/2123768546878484760</link>
-      <guid isPermaLink="false">2123768546878484760</guid>
-      <description>Who's shipping something this week? 🚀
-
-I'd like to #connect with people into:
-
-🤖 AI agents &amp; MCP: agents that do real work
-🛠️ Dev tools: build fast without cutting corners
-📈 SaaS: profitable from day one
-🔒 Security: secure by design, calm when incidents hit
-
-I share what I learn building my side projects. Coming soon: lessons from launching 3 products in AI, profitability, security and automation.
-
-Drop a 👋 and what you're building. I read every reply.</description>
-      <pubDate>Fri, 20 Nov 2026 13:20:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>@marywontwait: HERE'S WHAT ACTUALLY MOVED IN AI. AI AGENTS NOW HAVE A BUDGET AND A COMPANY CARD…</title>
-      <link>https://x.com/marywontwait/status/2123765074883948835</link>
-      <guid isPermaLink="false">2123765074883948835</guid>
-      <description>HERE'S WHAT ACTUALLY MOVED IN AI.
-
-AI AGENTS NOW HAVE A BUDGET AND A COMPANY CARD.
-THE RULES FOR WHAT THEY CAN SEE ARE STILL BEING WRITTEN.
-
-1. @OpenAI published its own usage numbers on Nov 18. At list prices, its median researcher used $2,400 of AI agent time a day in October. Asked what they'd give up to keep their coding agents for three months, the median answer was 40% of their team's headcount. On Nov 17, Business Insider reported a Salesforce memo putting every role on a monthly token bu</description>
-      <pubDate>Fri, 20 Nov 2026 13:07:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>@beginnersblog1: You don't need to animate every frame manually to create professional motion gra…</title>
-      <link>https://x.com/beginnersblog1/status/2123653705052696763</link>
-      <guid isPermaLink="false">2123653705052696763</guid>
-      <description>You don't need to animate every frame manually to create professional motion graphics anymore.
-
-Claude can help you turn a simple idea into a product explainer, animated chart, or even a cinematic scene.
-
-And I think this is one of its most underrated uses.
-
-Most people associate AI video with generating realistic clips.
-
-But what if you want to explain how your product works? Visualize a complex AI system? Or turn boring data into something people actually understand?
-
-That's where Claude Code </description>
-      <pubDate>Fri, 20 Nov 2026 05:44:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
