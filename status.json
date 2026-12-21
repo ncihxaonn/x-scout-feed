@@ -1,16 +1,16 @@
 {
-  "last_run_at": "2026-12-21T04:41:03+08:00",
-  "last_success_at": "2026-12-21T04:41:03+08:00",
+  "last_run_at": "2026-12-22T04:37:21+08:00",
+  "last_success_at": "2026-12-22T04:37:21+08:00",
   "status": "ok",
-  "last_window_start": "2026-12-17T20:38:24Z",
-  "next_window_start": "2026-12-18T20:41:03Z",
+  "last_window_start": "2026-12-18T20:41:03Z",
+  "next_window_start": "2026-12-19T20:37:21Z",
   "queries_executed": 2,
   "queries": [
     "(\"non-technical\" OR \"no coding background\" OR \"marketer\" OR \"non-dev\") (built OR shipped OR building) (\"AI agent\" OR \"vibe coding\" OR \"vibe coded\" OR automation) lang:en -is:retweet -is:reply -giveaway",
     "(\"AI agent\" OR \"vibe coding\" OR \"automation\") (\"what I learned\" OR \"lessons\" OR \"failed\" OR \"broke\" OR \"tradeoff\" OR \"postmortem\") (built OR building) lang:en -is:retweet -is:reply -giveaway"
   ],
-  "returned": 46,
+  "returned": 48,
   "selected": 6,
   "new": 6,
-  "total": 163
+  "total": 161
 }

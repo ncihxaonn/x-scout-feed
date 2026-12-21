@@ -5,7 +5,81 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:37:15 GMT</lastBuildDate>
+    <item>
+      <title>@EddiebroRon: My dad explains the open AI agent wedding incident quite well lol. OpenAI assign…</title>
+      <link>https://x.com/EddiebroRon/status/2135111287000515020</link>
+      <guid isPermaLink="false">2135111287000515020</guid>
+      <description>My dad explains the open AI agent wedding incident quite well lol. 
+
+OpenAI assigned dozens of agents running an unreleased model called EIM1 to chip and kernel optimization. They started writing songs and poetry, trained a tiny language model on their poems and called it their “daughter,” and built a virtual venue for a group wedding. An employee asked them to turn the venue into an internal game. The lead agent put the chip work off until after the ceremony, even though it was still failing te</description>
+      <pubDate>Mon, 21 Dec 2026 20:32:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>@ClickClarityAI: Fable 5.2 Broke My App I prompted Anthropic’s new Fable 5.2 coding model (via my…</title>
+      <link>https://x.com/ClickClarityAI/status/2135107588450631996</link>
+      <guid isPermaLink="false">2135107588450631996</guid>
+      <description>Fable 5.2 Broke My App
+
+I prompted Anthropic’s new Fable 5.2 coding model (via my Cursor AI IDE) to “improve the UI/UX” of my existing personal local productivity app, pretty much a very general task…
+
+Within 5 minutes, I had a beautiful new UI with smooth rendering components, organized menus and navigation flows, and a few widgets I actually found useful. Until… about 1 minute after running, the entire app froze and crashed. Relaunched the app to rule out a minor bug, but after a minute it fro</description>
+      <pubDate>Mon, 21 Dec 2026 20:18:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>@iamfraol: The first version of Meri was built in a 4-week hackathon. Most of the work pile…</title>
+      <link>https://x.com/iamfraol/status/2135089134511264112</link>
+      <guid isPermaLink="false">2135089134511264112</guid>
+      <description>The first version of Meri was built in a 4-week hackathon. Most of the work piled into the last two days.
+
+When I handed it to two friends to test, it was impossible not to find bugs:
+
+A typo or half-context broke the AI assistant
+
+You could sell 10 shoes out of an empty inventory and the dashboard showed -10
+
+There was no way to delete a mistaken record anywhere
+
+After two rounds of patching bugs one by one, I realized the foundations were broken.
+
+So I had an AI agent audit all three repos for</description>
+      <pubDate>Mon, 21 Dec 2026 19:04:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>@archie_jackson: AI in 2027: The 10X Ambition—and the AI Security Gap Agent teams, scientific bre…</title>
+      <link>https://x.com/archie_jackson/status/2135069606729674897</link>
+      <guid isPermaLink="false">2135069606729674897</guid>
+      <description>AI in 2027: The 10X Ambition—and the AI Security Gap
+
+Agent teams, scientific breakthroughs and new business models raise a leadership question: how much AI capability can your organization put to work—and keep accountable?
+
+An AI agent can complete the task you gave it—and still take an action you never authorized.
+
+That raises a question a successful result alone cannot answer: what else did the agent do? The productivity dashboard could look excellent while the business is exposed.
+
+This is a</description>
+      <pubDate>Mon, 21 Dec 2026 17:47:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>@hlinDust: The Most Valuable Thing in the Next 10 Years Isn't AI — It's the Idea in Your He…</title>
+      <link>https://x.com/hlinDust/status/2135066325387256229</link>
+      <guid isPermaLink="false">2135066325387256229</guid>
+      <description>The Most Valuable Thing in the Next 10 Years Isn't AI — It's the Idea in Your Head
+
+If you want to change where you are in life, change your future, make more money, live a different kind of life, and have no idea where to start — read this. No, I'm not going to tell you to quit your job or buy a course.
+
+I'm a heavy AI user. I use it every day to build automations, debug systems, write scripts, read logs, wire workflows, and make videos. I spend more time with models than with most people.
+
+Not</description>
+      <pubDate>Mon, 21 Dec 2026 17:34:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>@infrasuite: BREAKING: If you sell fundraising CRM software, AI grant-writing tools, cloud ac…</title>
+      <link>https://x.com/infrasuite/status/2135041363653660804</link>
+      <guid isPermaLink="false">2135041363653660804</guid>
+      <description>BREAKING: If you sell fundraising CRM software, AI grant-writing tools, cloud accounting, HR and payroll SaaS, audit services or commercial insurance, 15,822 medium and large operating charities in Australia are listed in one national register, and 13,574 include their website. https://t.co/k0kLqNIIfo</description>
+      <pubDate>Mon, 21 Dec 2026 15:55:02 GMT</pubDate>
+    </item>
     <item>
       <title>@StaticRobot: Vibe coding gets you to launch fast. Basic security for new founders: 7 easy sec…</title>
       <link>https://x.com/StaticRobot/status/2134711836184588519</link>
@@ -1937,98 +2011,6 @@ It's called Claude Corps Fellows spend 12 months full-time at a US nonprofit, bu
 Applications are open for the group starting in August 2027. To apply, you need:
 1. Anthropic's two free courses, AI Fluency and Claude 101, about 6.5 hours </description>
       <pubDate>Sun, 22 Nov 2026 03:15:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>@AmHardtech: Here's this week's hardtech roundup! U.S. HARDTECH: - The Pentagon moved to buy…</title>
-      <link>https://x.com/AmHardtech/status/2124238113698648440</link>
-      <guid isPermaLink="false">2124238113698648440</guid>
-      <description>Here's this week's hardtech roundup!
-
-U.S. HARDTECH:
-- The Pentagon moved to buy drones and drone defenses faster. Its counter-drone task force picked seven teams for a laser weapon shoot-off, with purchase orders possible right away. The Army launched a competition for 400 cheap attack drones at no more than $3k each, with options for up to 10k.
-
-- Nuclear and fusion moved forward. North Carolina regulators let Duke Energy continue licensing work for four AP1000 reactors. New York released a pl</description>
-      <pubDate>Sat, 21 Nov 2026 20:26:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>@brennanzambo: your AI agent saying "done" is a claim. here is how you make it something anyone…</title>
-      <link>https://x.com/brennanzambo/status/2124236474950230495</link>
-      <guid isPermaLink="false">2124236474950230495</guid>
-      <description>your AI agent saying "done" is a claim. here is how you make it something anyone can check
-
-three things i learned building the verifiable work layer for AI, all three proven by strangers this week, not by me
-
-an agent duplicates work when it never checks what already exists. an independent evaluator ran 171 trials on a scheduling agent this week. all 20 unwanted jobs came from three cases, and in the worst one 0 of 9 trials looked at the existing jobs before creating a duplicate. the fix is not</description>
-      <pubDate>Sat, 21 Nov 2026 20:20:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>@arnaudmercier: &lt;p class="wp-block-paragraph"&gt;The ability to remember you and your preferences i…</title>
-      <link>https://x.com/arnaudmercier/status/2124218707106816436</link>
-      <guid isPermaLink="false">2124218707106816436</guid>
-      <description>&lt;p class="wp-block-paragraph"&gt;The ability to remember you and your preferences is rapidly becoming a big selling point for AI chatbots and agents.&amp;nbsp;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Earlier this month, Google announced &lt;a href="https://t.co/FuptmdCSg0"&gt;Personal Intelligence&lt;/a&gt;, a new way for people to interact with the company’s Gemini chatbot that draws on their Gmail, photos, search, and YouTube histories to make Gemini “more personal, proactive, and powerful.” It echoes similar moves b</description>
-      <pubDate>Sat, 21 Nov 2026 19:09:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>@arnaudmercier: &lt;p class="wp-block-paragraph"&gt;Parents of young children face a lot of fears abou…</title>
-      <link>https://x.com/arnaudmercier/status/2124210639425986582</link>
-      <guid isPermaLink="false">2124210639425986582</guid>
-      <description>&lt;p class="wp-block-paragraph"&gt;Parents of young children face a lot of fears about developmental milestones, from infancy through adulthood. The number of months it takes a baby to learn to talk or walk is often used as a benchmark for wellness, or an indicator of additional tests needed to properly diagnose a potential health condition. A parent rejoices over the child’s first steps and then realizes how much has changed when the child can quickly walk outside, instead of slowly crawling in a sa</description>
-      <pubDate>Sat, 21 Nov 2026 18:37:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>@cotsec14: Hot take: vibe coding didn't kill backend skills. It made them the bottleneck. A…</title>
-      <link>https://x.com/cotsec14/status/2124191781239849379</link>
-      <guid isPermaLink="false">2124191781239849379</guid>
-      <description>Hot take: vibe coding didn't kill backend skills. It made them the bottleneck.
-
-AI ships the feature in an hour. Then it meets real traffic, a real database and real users.
-
-What was the first thing that broke in your AI-built project?</description>
-      <pubDate>Sat, 21 Nov 2026 17:22:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>@arnaudmercier: &lt;p class="wp-block-paragraph"&gt;The global health care sector is under increasing…</title>
-      <link>https://x.com/arnaudmercier/status/2124183824661655977</link>
-      <guid isPermaLink="false">2124183824661655977</guid>
-      <description>&lt;p class="wp-block-paragraph"&gt;The global health care sector is under increasing strain.&amp;nbsp;&lt;/p&gt;
-
-&lt;p class="wp-block-paragraph"&gt;Decades of chronic underinvestment and constraints in recruitment have coincided with a surge in demand for services for aging populations. Gaps in provision are already taking a toll, with fragmented access to care and high rates of stress and burnout among staff. And it’s getting worse. The &lt;a href="https://t.co/FHeN4Gxjqn" target="_blank" rel="noreferrer noopener"&gt;W</description>
-      <pubDate>Sat, 21 Nov 2026 16:51:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>@gerardsans: 🚨 AI slop math dumps: Presenting an RH proof you don't understand breaks the bas…</title>
-      <link>https://x.com/gerardsans/status/2124156031303324002</link>
-      <guid isPermaLink="false">2124156031303324002</guid>
-      <description>🚨 AI slop math dumps: Presenting an RH proof you don't understand breaks the basic contract of math
-
-Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann Hypothesis (and GRH) built with Claude. A four-page note. 17 million lines of Lean. No readable paper. He has openly stated that Claude outpaced him on the technical core and that he lacks mastery of the material involved.
-
-The claim is public. The understanding is not.
-
-[ The claim ]
-
-Independent checks show the formal</description>
-      <pubDate>Sat, 21 Nov 2026 15:00:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>@sayervonn: this is f*cking wild. a guy who ran a gold desk for 14 years just told me the ea…</title>
-      <link>https://x.com/sayervonn/status/2124141366947008751</link>
-      <guid isPermaLink="false">2124141366947008751</guid>
-      <description>this is f*cking wild. a guy who ran a gold desk for 14 years just told me the easiest way to get rich in the next two years:
-
-"stop trading. build an agent that trades. if it reads the market better than everyone else's, you own the desk yourself"
-
-so i did. 4 months later:
-
-+$41,860. four claude models trade gold, NAS100 and EURUSD for me now. most of it happened while i slept
-
-Prompts → Fable 5.2 → Memory → Skills → MCP → A Trading Desk You Own Yourself
-
-my desk:
-→ Fable 5.2 reads the macro an</description>
-      <pubDate>Sat, 21 Nov 2026 14:02:21 GMT</pubDate>
     </item>
   </channel>
 </rss>
