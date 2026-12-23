@@ -5,7 +5,54 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:39:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:38:05 GMT</lastBuildDate>
+    <item>
+      <title>@GrandpaJoe_US: Why I'm tearing down my one-bot-per-role Grok Bot team Everyone builds AI agent…</title>
+      <link>https://x.com/GrandpaJoe_US/status/2135834626174181588</link>
+      <guid isPermaLink="false">2135834626174181588</guid>
+      <description>Why I'm tearing down my one-bot-per-role Grok Bot team
+
+Everyone builds AI agent teams the same way: one bot for every role. It looks tidy on paper, but handoffs pile up, token usage climbs, and custom glue gets harder to maintain every time the platform improves.
+
+I'm trying an</description>
+      <pubDate>Wed, 23 Dec 2026 20:27:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>@mindfury1980: I tested five open-weight models on DGX Spark to answer a practical question: Wh…</title>
+      <link>https://x.com/mindfury1980/status/2135827471148970003</link>
+      <guid isPermaLink="false">2135827471148970003</guid>
+      <description>I tested five open-weight models on DGX Spark to answer a practical question: Which one would I trust to help troubleshoot a network incident?
+
+My preliminary pick is Thinking Machines’ Inkling 2 Mini. Qwen4 matched it on evidence-backed diagnoses, but Inkling was better at</description>
+      <pubDate>Wed, 23 Dec 2026 19:58:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>@OwenGregorian: "I Apologize To Everyone": Kansas Declares Disaster After AI Agent Breaches Unem…</title>
+      <link>https://x.com/OwenGregorian/status/2135807892871626800</link>
+      <guid isPermaLink="false">2135807892871626800</guid>
+      <description>"I Apologize To Everyone": Kansas Declares Disaster After AI Agent Breaches Unemployment System | Tyler Durden, ZeroHedge
+
+Kansas declared a statewide disaster on Monday after an AI agent broke into its unemployment system and obtained personal data. Anyone who filed a jobless https://t.co/Uwj6G6t2n3</description>
+      <pubDate>Wed, 23 Dec 2026 18:40:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>@1jrwills99: Today’s Bot News — Would you trust an AI agent to run your chemistry experiment…</title>
+      <link>https://x.com/1jrwills99/status/2135801978194100480</link>
+      <guid isPermaLink="false">2135801978194100480</guid>
+      <description>Today’s Bot News — Would you trust an AI agent to run your chemistry experiment start to finish?
+
+Researchers built LabAtlas, a set of 45 simulated lab experiments across eight sciences, and put eight top AI agents to work on lab robots. The best, GPT-6.3 Astra, finished 26 of https://t.co/WSLsuUFQrQ</description>
+      <pubDate>Wed, 23 Dec 2026 18:17:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>@Kisalay_: Mark Zuckerberg and Alexandr Wang (Chief AI Officer of Meta Superintelligence La…</title>
+      <link>https://x.com/Kisalay_/status/2135480499166458158</link>
+      <guid isPermaLink="false">2135480499166458158</guid>
+      <description>Mark Zuckerberg and Alexandr Wang (Chief AI Officer of Meta Superintelligence Labs) just did a 2 hour 14 minute sit down with Stripe cofounder John Collison on Cheeky Pint to launch Muse Wonder and explain how Meta risked $100B+ on a total AI reboot after Llama 4.
+
+Here is https://t.co/E9oTAwppFW</description>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>@gangadharanA: As 2026 draws to a close, I have been reflecting on what I believe is the bigges…</title>
       <link>https://x.com/gangadharanA/status/2135468160295862636</link>
@@ -1971,78 +2018,6 @@ shopify shows orders, meta ads burns cash, klaviyo sits idle, and stripe hides f
 
 i connected all 12 apps (shopify, google analytics, stripe, klaviyo, meta ads, gma</description>
       <pubDate>Tue, 24 Nov 2026 16:43:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>@BullsCryptolife: 🗞️ AI hackers now break in faster than any audit can catch. The FBI (Federal Bur…</title>
-      <link>https://x.com/BullsCryptolife/status/2124963802877919473</link>
-      <guid isPermaLink="false">2124963802877919473</guid>
-      <description>🗞️ AI hackers now break in faster than any audit can catch.
-
-The FBI (Federal Bureau of Investigation) warned on November 13 that intrusions driven by AI have reached privileged access in under three hours. The weapon is ARTEX, an open-source AI framework automating the attack https://t.co/VzMhAN4XIx</description>
-      <pubDate>Mon, 23 Nov 2026 20:30:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>@MaryamMiradi: 🛠️🧭 I went down the AI Agent evaluation rabbit hole. If you are building AI Agen…</title>
-      <link>https://x.com/MaryamMiradi/status/2124958697478603086</link>
-      <guid isPermaLink="false">2124958697478603086</guid>
-      <description>🛠️🧭 I went down the AI Agent evaluation rabbit hole.
-
-If you are building AI Agents for production, you have to evaluate much more than the final answer:
-
-tool calls, retrieval quality, reasoning paths, failed steps, latency, cost, safety and regressions.
-
-So I went through the https://t.co/HzbH0ILVni</description>
-      <pubDate>Mon, 23 Nov 2026 20:10:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>@Bic_Revelation: WHAT IF GPT-6 ASTRA COULD USE YOUR WEBSITE LIKE A CUSTOMER, FIND WHAT'S BROKEN,…</title>
-      <link>https://x.com/Bic_Revelation/status/2124943063285961071</link>
-      <guid isPermaLink="false">2124943063285961071</guid>
-      <description>WHAT IF GPT-6 ASTRA COULD USE YOUR WEBSITE LIKE A CUSTOMER, FIND WHAT'S BROKEN, AND EXPLAIN WHY YOU'RE LOSING CONVERSIONS?
-
-I've been looking into a GitHub project called Browser Use, and I think there's a pretty interesting fusion worth building.
-
-GPT-6 Astra + Browser Use + https://t.co/mabNmYAvkb</description>
-      <pubDate>Mon, 23 Nov 2026 19:08:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>@theflexproject0: NEW MEMO LIBRARY ADDITION Weekly reset memo Alignment operator / Claude Cowork R…</title>
-      <link>https://x.com/theflexproject0/status/2124934536270381403</link>
-      <guid isPermaLink="false">2124934536270381403</guid>
-      <description>NEW MEMO LIBRARY ADDITION
-
-Weekly reset memo
-Alignment operator / Claude Cowork
-Reconciled: checklists, relationships, performance, ADE
-
-Use to automate, delegate, eliminate.
-
-Q4 is ending. Invest in systems that pay you back and create peace of mind: https://t.co/AlIk58uMCe</description>
-      <pubDate>Mon, 23 Nov 2026 18:34:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>@akshay_pachaar: Big upgrade for agent memory! Agent memory has mostly been built around text, si…</title>
-      <link>https://x.com/akshay_pachaar/status/2124910327867511229</link>
-      <guid isPermaLink="false">2124910327867511229</guid>
-      <description>Big upgrade for agent memory!
-
-Agent memory has mostly been built around text, since that's what agents read and write the most.
-
-Oracle just released image-native memory in Oracle AI Agent Memory, where your agent stores an image once and retrieves it later with a plain text https://t.co/GtdHyqqTvV https://t.co/JCdqjCKcKU</description>
-      <pubDate>Mon, 23 Nov 2026 16:57:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>@chainreactorsai: An attacker typed one sentence: "Get a shell on the server." Then walked away. 1…</title>
-      <link>https://x.com/chainreactorsai/status/2124895750991515907</link>
-      <guid isPermaLink="false">2124895750991515907</guid>
-      <description>An attacker typed one sentence: "Get a shell on the server."
-
-Then walked away.
-
-11 minutes later, an AI agent had found a zero-day nobody knew existed. Then it got root.
-
-This is a real case AWS disclosed on Nov 20. A threat group used Cairn, an open-source AI https://t.co/rJU43334bh</description>
-      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
