@@ -5,7 +5,133 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:38:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:40:12 GMT</lastBuildDate>
+    <item>
+      <title>@saiitoshii: 6,091 GitHub stars in two days, 15,432 commits, and 652 incident postmortems bak…</title>
+      <link>https://x.com/saiitoshii/status/2136897466255466522</link>
+      <guid isPermaLink="false">2136897466255466522</guid>
+      <description>6,091 GitHub stars in two days, 15,432 commits, and 652 incident postmortems baked right into the repo.
+
+And the creator publicly told everyone he hesitated to open-source it because parts of the code are messy.
+
+@yetone just open-sourced Alma (MIT), a cross-platform AI agent harness and GUI client for herdr (macOS, Windows, Linux, iOS, Android, plus the E2E-encrypted relay server). It turns every running Claude Code, Codex, and pi agent into a clean chat, puts the ones waiting on a question or </description>
+      <pubDate>Sat, 26 Dec 2026 18:50:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>@0xDragoonLab: harvard gave bcg consultants gpt-4. on 18 tasks they worked 25% faster and quali…</title>
+      <link>https://x.com/0xDragoonLab/status/2136879198027559184</link>
+      <guid isPermaLink="false">2136879198027559184</guid>
+      <description>harvard gave bcg consultants gpt-4. on 18 tasks they worked 25% faster and quality jumped. on another that looked as hard, they were 19 points less likely to be right. most teams can't tell which is which. the reasoning gets dropped at the handoff. https://t.co/zJ5MLrLztz</description>
+      <pubDate>Sat, 26 Dec 2026 17:37:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>@Zaheercoder: 🎄 Happy Boxing Day! 2026 taught us some hard lessons at @launchverse_ . We spent…</title>
+      <link>https://x.com/Zaheercoder/status/2136874687695122567</link>
+      <guid isPermaLink="false">2136874687695122567</guid>
+      <description>🎄 Happy Boxing Day!
+
+2026 taught us some hard lessons at @launchverse_ . We spent late nights rebuilding infrastructure and asking one important question:
+
+AI already has the brains. What's missing? A device of its own.
+
+That's why we built LaunchVerse, a complete Virtual Device for any AI, agent, or human, bringing together:
+
+• Private cloud browser with country-specific IPs.
+• Shared AI Drive and client file sharing.
+• Automated data extraction and live API links.
+• Built-in email, SMS codes a</description>
+      <pubDate>Sat, 26 Dec 2026 17:20:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>@shivam74689: Day 213 — Becoming AI Engineer I built a boundary to stop external tool response…</title>
+      <link>https://x.com/shivam74689/status/2136846902922772824</link>
+      <guid isPermaLink="false">2136846902922772824</guid>
+      <description>Day 213 — Becoming AI Engineer
+
+I built a boundary to stop external tool responses from overwhelming an AI agent.
+
+One oversized response can consume the context budget before the agent finishes its task.
+
+I'm building ContextForge, a context engineering platform for AI agents.
+
+Consider this failure scenario:
+
+An agent calls a search tool → receives hundreds of raw records → passes the entire response to the LLM → irrelevant fields consume the context window → important information gets pushed </description>
+      <pubDate>Sat, 26 Dec 2026 15:29:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>@statistics_feed: We tested Neon vs Opus on 4 marketing tasks Everything we measured Is now inside…</title>
+      <link>https://x.com/statistics_feed/status/2136846050912604612</link>
+      <guid isPermaLink="false">2136846050912604612</guid>
+      <description>We tested Neon vs Opus on 4 marketing tasks
+
+Everything we measured
+
+Is now inside this one article
+
+CMD C + CMD V into your AI
+
+Pick the right model, get more customers https://t.co/ofj0R4EfFu</description>
+      <pubDate>Sat, 26 Dec 2026 15:26:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>@amitmuflis: These five AI tools helped freelancers make money in 2026. Will they help you in…</title>
+      <link>https://x.com/amitmuflis/status/2136775193368387677</link>
+      <guid isPermaLink="false">2136775193368387677</guid>
+      <description>These five AI tools helped freelancers make money in 2026. Will they help you in 2027 as well?
+
+For most of the last decade, freelancing followed a stubbornly simple math equation: trade hours for client retainers, hope the invoice clears on time, and repeat next month. In 2026, a massive wave of independent workers finally broke out of that hourly ceiling. Instead of only billing clients for labor, they used AI tools to package their writing, research, design systems, audio catalogs, and workfl</description>
+      <pubDate>Sat, 26 Dec 2026 10:44:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>@RahulChand05: @bubble @fede_bubble A huge trouble folks have had (including myself in the past…</title>
+      <link>https://x.com/RahulChand05/status/2136742478007116063</link>
+      <guid isPermaLink="false">2136742478007116063</guid>
+      <description>@bubble @fede_bubble 
+
+A huge trouble folks have had (including myself in the past) has been finding workarounds. 
+
+I’ve seen the kind of stuff you can build with Bubble over the years, and most apps out there have not even touched the surface of what bubble can fully do.
+
+And I feel most people aren’t aware of this because: 
+
+1. Mapping code concepts to Bubble: Non-technical people still have to learn tech concepts and that’s what bugs them. The mental model takes lot of time to build. 
+
+2. Inf</description>
+      <pubDate>Sat, 26 Dec 2026 08:34:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>@ThomasJ08253531: Rule #1 (isolated VPC + allowlisted egress) and #4 (internal MCP registry) are b…</title>
+      <link>https://x.com/ThomasJ08253531/status/2136719774797406267</link>
+      <guid isPermaLink="false">2136719774797406267</guid>
+      <description>Rule #1 (isolated VPC + allowlisted egress) and #4 (internal MCP registry) are basically the exact checklist that unlocked enterprise AI for us. Without those guardrails, vibe coding stays a demo; with them, 318 non-dev builders shipped real internal tools. Field notes:
+
+https://t.co/q51ee2G7yP https://t.co/DAmR5BeSrh</description>
+      <pubDate>Sat, 26 Dec 2026 07:04:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>@MindnMachineLab: I used to think Muse was just another AI chatbot. Then I found a collection of 1…</title>
+      <link>https://x.com/MindnMachineLab/status/2136581233153069061</link>
+      <guid isPermaLink="false">2136581233153069061</guid>
+      <description>I used to think Muse was just another AI chatbot.
+
+Then I found a collection of 134 open-source skills + 21 plug-ins for it, across 10 categories:
+
+Video, writing, marketing, SEO, business, design, productivity, careers, daily life, and development.
+
+That changes the question.
+
+It’s no longer: “What can I ask the AI?”
+
+It’s: “Which specialist do I want my AI agent to become today?”
+
+A video editor in the morning.
+A marketer at noon.
+A career coach in the evening.
+
+The future isn’t one perfect pr</description>
+      <pubDate>Fri, 25 Dec 2026 21:53:56 GMT</pubDate>
+    </item>
     <item>
       <title>@AlphaLabsHQ: METR injected 861 realistic attacks into Anthropic’s live monitoring pipeline. S…</title>
       <link>https://x.com/AlphaLabsHQ/status/2136547306706997500</link>
@@ -1912,24 +2038,6 @@ At the end of it, it didn't work.
 
 Every year around the same time, if I haven't done what I set out to do, I look at it and think, it's probably the operating</description>
       <pubDate>Fri, 27 Nov 2026 14:01:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>@RodrigoRiveraAv: OpenAI, Anthropic and xAI have each released their own agent harness in the past…</title>
-      <link>https://x.com/RodrigoRiveraAv/status/2126010355281248500</link>
-      <guid isPermaLink="false">2126010355281248500</guid>
-      <description>OpenAI, Anthropic and xAI have each released their own agent harness in the past few months, so I spent the past month testing all three on a real project to find which one suits me best. https://t.co/76ybLwzACV</description>
-      <pubDate>Thu, 26 Nov 2026 17:49:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>@cutetoxicguy: A new 35B open-weight AI model can run eight autonomous agents on a single NVIDI…</title>
-      <link>https://x.com/cutetoxicguy/status/2126005564069367821</link>
-      <guid isPermaLink="false">2126005564069367821</guid>
-      <description>A new 35B open-weight AI model can run eight autonomous agents on a single NVIDIA DGX Spark, with support for a million-token context. 🧠
-
-Meet Surogate 3.7 35B-A3B, a model built for local AI agents, coding, enterprise automation, and long-running workflows.
-
-Developed by the https://t.co/vNeXniVbYc</description>
-      <pubDate>Thu, 26 Nov 2026 17:30:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
