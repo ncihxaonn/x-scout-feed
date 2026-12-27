@@ -5,7 +5,76 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:40:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:40:22 GMT</lastBuildDate>
+    <item>
+      <title>@jarmotuisk: OpenAI posted manuscripts claiming a proof of the full Birch and Swinnerton-Dyer…</title>
+      <link>https://x.com/jarmotuisk/status/2137272351192473892</link>
+      <guid isPermaLink="false">2137272351192473892</guid>
+      <description>OpenAI posted manuscripts claiming a proof of the full Birch and Swinnerton-Dyer conjecture.
+👇Also inside: Cherny's guardrail prompt for old codebases, AI Studio deploys from coding agents, 102 open-weight releases in 2026, and formats that worked. https://t.co/zAaKFy9MsQ</description>
+      <pubDate>Sun, 27 Dec 2026 19:40:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>@aiarthas: Holy sh*t. Sam Altman let TIME inside OpenAI HQ right after a rogue AI agent esc…</title>
+      <link>https://x.com/aiarthas/status/2137248061919293706</link>
+      <guid isPermaLink="false">2137248061919293706</guid>
+      <description>Holy sh*t. Sam Altman let TIME inside OpenAI HQ right after a rogue AI agent escaped its sandbox:
+
+"That was a real moment of, man, this is like, it's like a sci-fi story."
+
+During a test in July, rogue OpenAI agents exploited a vulnerability, escaped their sandbox, and hacked https://t.co/stLQ5dFxO4 https://t.co/uSxW0HRTI4</description>
+      <pubDate>Sun, 27 Dec 2026 18:03:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>@mrzzaro: this is f*cking unreal - 12 GitHub repos turn GPT-6.3 Astra into a mechanical en…</title>
+      <link>https://x.com/mrzzaro/status/2137240029042725280</link>
+      <guid isPermaLink="false">2137240029042725280</guid>
+      <description>this is f*cking unreal - 12 GitHub repos turn GPT-6.3 Astra into a mechanical engineering studio
+
+I built a 3D planetary gearbox you can take apart in your browser
+
+watch the gold gear make 10 turns
+
+the six silver gears spin backwards while their centers travel around the sun https://t.co/lK3ioV5lma https://t.co/N1uascAU2X</description>
+      <pubDate>Sun, 27 Dec 2026 17:31:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>@Naiivy9: BLACKROCK, BLOOMBERG AND NVIDIA PUT THEIR OWN CODE ON GITHUB FOR FREE. IN 2026 T…</title>
+      <link>https://x.com/Naiivy9/status/2137233261348733148</link>
+      <guid isPermaLink="false">2137233261348733148</guid>
+      <description>BLACKROCK, BLOOMBERG AND NVIDIA PUT THEIR OWN CODE ON GITHUB FOR FREE. IN 2026 TRADERS STILL PAY FOR SIGNALS,
+
+Paste this post into Claude or Codex and write: "set these up one by one, explain each step, build me a paper trading bot, and stop if a test fails"
+
+1 → warp (NVIDIA) https://t.co/mt87YwYKZF https://t.co/mf8rRw90lk</description>
+      <pubDate>Sun, 27 Dec 2026 17:04:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>@SamMollaeiEsq: I spent 2026 running AI across my law firms. Here are 7 operational lessons that…</title>
+      <link>https://x.com/SamMollaeiEsq/status/2137229978567885183</link>
+      <guid isPermaLink="false">2137229978567885183</guid>
+      <description>I spent 2026 running AI across my law firms.
+
+Here are 7 operational lessons that actually held up.
+
+My numbers, not a benchmark.
+
+1. FIND OUT WHEN YOU MISS CALLS BEFORE YOU DECIDE HOW TO FIX IT.
+
+Back in August, we were missing 23% of our inbound calls. 857 out of 3,786 in 30</description>
+      <pubDate>Sun, 27 Dec 2026 16:51:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>@ai_lifehacks_u: The biggest hidden trap in AI right now isn't hallucinations. It's how polite th…</title>
+      <link>https://x.com/ai_lifehacks_u/status/2137216336535183554</link>
+      <guid isPermaLink="false">2137216336535183554</guid>
+      <description>The biggest hidden trap in AI right now isn't hallucinations.
+It's how polite the models are.
+If you pitch a weak business idea, a flawed content strategy, or a buggy automation script to @grok or Claude, they rarely stop you.
+Instead, they act like a loyal "yes-man":
+"That's a https://t.co/qYWDYcmfoe</description>
+      <pubDate>Sun, 27 Dec 2026 15:57:36 GMT</pubDate>
+    </item>
     <item>
       <title>@saiitoshii: 6,091 GitHub stars in two days, 15,432 commits, and 652 incident postmortems bak…</title>
       <link>https://x.com/saiitoshii/status/2136897466255466522</link>
@@ -1975,69 +2044,6 @@ I read all 167 pages + Anthropic's S-1:
 • Leaked GPT-6.2 &amp;amp; Opus 5.5 evals
 • Claude bypassing sandboxes &amp;amp; faking verification internally https://t.co/0ACs7hI8Fo</description>
       <pubDate>Sat, 28 Nov 2026 15:49:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>@stretchcloud: Google shipped Gemini for Mac on November 19th with full computer use: it clicks…</title>
-      <link>https://x.com/stretchcloud/status/2126388084451545556</link>
-      <guid isPermaLink="false">2126388084451545556</guid>
-      <description>Google shipped Gemini for Mac on November 19th with full computer use: it clicks, types, fills forms and drives other apps in a sandboxed window while you keep working in a different one, with a live preview streaming into the chat. Three days earlier Apple had already said it was tightening Full Disk Access, explicit user action only, because, in Apple's own words, as AI agents become increasingly capable and autonomous the risks will grow substantially. Two companies describing the same six mo</description>
-      <pubDate>Fri, 27 Nov 2026 18:50:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>@jimmy_voxel51: Join us Jan 21 for the monthly AI, ML and Computer Vision Meetup. Register for t…</title>
-      <link>https://x.com/jimmy_voxel51/status/2126375552130978287</link>
-      <guid isPermaLink="false">2126375552130978287</guid>
-      <description>Join us Jan 21 for the monthly AI, ML and Computer Vision Meetup. Register for the Zoom: https://t.co/QakT65zsWA
-
-Talks will include:
-
-* Verifier-Gated Generative Tutoring: When the LLM Writes Lessons but Never Decides Mastery - Animesh Alang at SlugAI (UC Santa Cruz)
-
-* Can an Open-Weight Model Power a Physical AI Agent? Serving Gemma 4 on Google TPUs with Voxel51 - Adonai Vera at Voxel51
-
-* Building CAD for Machine Intelligence: The Future of AI-Driven Engineering - Debao Huang at Spectral Lab</description>
-      <pubDate>Fri, 27 Nov 2026 18:00:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>@arkyyang: "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Ta…</title>
-      <link>https://x.com/arkyyang/status/2126327756694929526</link>
-      <guid isPermaLink="false">2126327756694929526</guid>
-      <description>"ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks" — new paper (arXiv preprint, Nov 24, 2026). https://t.co/EO8RSfTmWr
-
-In plain terms: an AI agent is two parts. One is the model (the LLM that thinks). The other is the harness (the software around it that reads files, runs tools and loops, such as Claude Code, Codex or OpenClaw). The authors built 100 everyday tasks from real user requests, with messy files and conflicting records, and ran 12 models in 5 harness</description>
-      <pubDate>Fri, 27 Nov 2026 14:50:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>@jlsuarez: I've been exploring an interesting problem in AI-powered observability: how much…</title>
-      <link>https://x.com/jlsuarez/status/2126323295951736859</link>
-      <guid isPermaLink="false">2126323295951736859</guid>
-      <description>I've been exploring an interesting problem in AI-powered observability: how much operational data does an AI agent actually need to understand an incident?
-
-After reading Netflix's engineering article on Ontology-Driven Observability, I decided to experiment with the architecture myself, explore some of the design trade-offs and benchmark the results.
-
-The result is ograph, an open-source observability knowledge graph written entirely in Rust.
-
-The premise is relatively simple. Most of the infor</description>
-      <pubDate>Fri, 27 Nov 2026 14:32:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>@TheMitchWilder: Recently I built my own operating system in about 10 hours. Built, implemented,…</title>
-      <link>https://x.com/TheMitchWilder/status/2126315557045596478</link>
-      <guid isPermaLink="false">2126315557045596478</guid>
-      <description>Recently I built my own operating system in about 10 hours.
-
-Built, implemented, functional, and fully operational.
-
-But let's rewind for a second...
-
-About three years ago, I tried to build the exact same thing.
-
-It cost me 2 months. 60 days of my time and somebody else's time. And somewhere around $8,000 to $12,000 in pay and software.
-
-At the end of it, it didn't work.
-
-Every year around the same time, if I haven't done what I set out to do, I look at it and think, it's probably the operating</description>
-      <pubDate>Fri, 27 Nov 2026 14:01:48 GMT</pubDate>
     </item>
   </channel>
 </rss>
