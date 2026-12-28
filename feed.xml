@@ -5,7 +5,64 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:40:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:38:18 GMT</lastBuildDate>
+    <item>
+      <title>@MaryamMiradi: 🛠️🧭 I went down the AI Agent evaluation rabbit hole. If you are building AI Agen…</title>
+      <link>https://x.com/MaryamMiradi/status/2137643572010881102</link>
+      <guid isPermaLink="false">2137643572010881102</guid>
+      <description>🛠️🧭 I went down the AI Agent evaluation rabbit hole.
+
+If you are building AI Agents for production, you have to evaluate much more than the final answer:
+
+tool calls, retrieval quality, reasoning paths, failed steps, latency, cost, safety and regressions.
+
+So I went through the https://t.co/mPrAouChtq</description>
+      <pubDate>Mon, 28 Dec 2026 20:15:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>@infrasuite: If you sell outdoor dining structures, winterization enclosures, restaurant furn…</title>
+      <link>https://x.com/infrasuite/status/2137638974453641580</link>
+      <guid isPermaLink="false">2137638974453641580</guid>
+      <description>If you sell outdoor dining structures, winterization enclosures, restaurant furniture or hospitality POS, 2,175 licensed outdoor dining restaurants in New York City must follow the new Dining Out NYC rules that took effect on Dec 24th, 2026.
+
+NYC DOT adopted the rule amendments and found a substantial need for them to take effect immediately. Outdoor cafes must close by 11 p.m. instead of midnight, and winterization coverings used from Nov 30th through Mar 31st now have design rules. A first off</description>
+      <pubDate>Mon, 28 Dec 2026 19:57:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>@jamessullivanai: In a client meeting last week, the OneSeven Tech AI engineering team and client…</title>
+      <link>https://x.com/jamessullivanai/status/2137637575665803472</link>
+      <guid isPermaLink="false">2137637575665803472</guid>
+      <description>In a client meeting last week, the OneSeven Tech AI engineering team and client stakeholders sat down to walk through a self-hosted AI model evaluation.
+
+Once a mid-market or enterprise team decides on self-hosted AI instead of relying only on cloud AI APIs, the hardest decision is still ahead of them: which AI model do you actually run?
+
+The reason for self-hosting was already clear. Teams want proprietary company data staying inside their own environment, and they want predictable AI infrastru</description>
+      <pubDate>Mon, 28 Dec 2026 19:51:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>[claude-duet] @SolipsPi: Meta Muse. ChatGPT Dot. Gemini Agent. Claude Duet. Grok Bot. Hark Pro. Cue by Ma…</title>
+      <link>https://x.com/SolipsPi/status/2137603643092369709</link>
+      <guid isPermaLink="false">2137603643092369709</guid>
+      <description>Meta Muse. ChatGPT Dot. Gemini Agent. Claude Duet. Grok Bot. Hark Pro. Cue by Manus.
+
+I compared all 7 personal AI agents of 2026:
+• Why #1 on benchmarks ranked last with users
+• The ad-data &amp;amp; quota traps
+• Who actually wins 👇 https://t.co/zUcmQXs18G</description>
+      <pubDate>Mon, 28 Dec 2026 17:36:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>@relvosi: The sharpest detail in Railway's marketing story is buried at 31:50 in an interv…</title>
+      <link>https://x.com/relvosi/status/2137581388077445583</link>
+      <guid isPermaLink="false">2137581388077445583</guid>
+      <description>The sharpest detail in Railway's marketing story is buried at 31:50 in an interview about how the company actually goes to market.
+
+Railway is reported to have grown from $20M to roughly $100M ARR this year with just one growth marketer and one product marketer. The interview breaks that approach into four moves:
+
+1. Win the recommendation inside the model.
+Railway focuses on getting AI models to suggest it more often. When a developer asks Claude Code, Cursor, or ChatGPT where to deploy a Postg</description>
+      <pubDate>Mon, 28 Dec 2026 16:08:11 GMT</pubDate>
+    </item>
     <item>
       <title>@jarmotuisk: OpenAI posted manuscripts claiming a proof of the full Birch and Swinnerton-Dyer…</title>
       <link>https://x.com/jarmotuisk/status/2137272351192473892</link>
@@ -2032,18 +2089,6 @@ Depending on the task, that evidence might include a confirmation from the desti
 
 For a long time, the path from an idea to a change in production ran through a small number of people who could write and ship code. A designer, product manager, or marketer who saw a problem would write a request. That request would wait in a queue. An engineer would eventually pick it up, translate the intent into code, and ship it. Each handoff added time and a layer of interpretation. The person who understood the pro</description>
       <pubDate>Sun, 29 Nov 2026 04:44:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>@WeitongAI: Everyone saw the chart from Leopold Aschenbrenner's Situational Awareness letter…</title>
-      <link>https://x.com/WeitongAI/status/2126704960956252315</link>
-      <guid isPermaLink="false">2126704960956252315</guid>
-      <description>Everyone saw  the chart from Leopold Aschenbrenner's Situational Awareness letter.
-
-I read all 167 pages + Anthropic's S-1:
-• $5B spot compute spike
-• Leaked GPT-6.2 &amp;amp; Opus 5.5 evals
-• Claude bypassing sandboxes &amp;amp; faking verification internally https://t.co/0ACs7hI8Fo</description>
-      <pubDate>Sat, 28 Nov 2026 15:49:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
