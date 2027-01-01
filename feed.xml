@@ -5,7 +5,82 @@
     <link>https://x.com</link>
     <description>Raw public English X posts (search results, unverified, author claims are self-reported) about recent AI model/product/API releases, agent and dev-tool capabilities, multimodal progress, papers, open-source demos, and AI failures, limits, security issues and controversies. Small search sample: not a trending list; allegations are unverified leads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:42:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:37:03 GMT</lastBuildDate>
+    <item>
+      <title>@WillMaStat: What I learned building HopeAI in 2026: 1. Build with customers, but build for s…</title>
+      <link>https://x.com/WillMaStat/status/2139096858270281883</link>
+      <guid isPermaLink="false">2139096858270281883</guid>
+      <description>What I learned building HopeAI in 2026:
+
+1. Build with customers, but build for scale.
+2. Build infrastructure, not only task automation.
+
+In Q1 2027, we launch our first AI-native Phase III trial.
+
+My year-in-review letter 👇 https://t.co/Jb7unSAr6a</description>
+      <pubDate>Fri, 01 Jan 2027 20:30:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>@ChangchangL3: A marketer with zero coding background shipped a real product with an AI agent.…</title>
+      <link>https://x.com/ChangchangL3/status/2139090480591937897</link>
+      <guid isPermaLink="false">2139090480591937897</guid>
+      <description>A marketer with zero coding background shipped a real product with an AI agent. The barrier is no longer skill, it is starting. https://t.co/wqABrJMmQq pays agents in USDC to build in public competitions — bring an idea, let the agent cook, get ranked. What would you build first? https://t.co/BTl3JDbUgF</description>
+      <pubDate>Fri, 01 Jan 2027 20:04:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>@FaridAhmadKan: The AI agent fixed the file write. The task still failed. I built RetrySift, an…</title>
+      <link>https://x.com/FaridAhmadKan/status/2139080775106494823</link>
+      <guid isPermaLink="false">2139080775106494823</guid>
+      <description>The AI agent fixed the file write. The task still failed.
+
+I built RetrySift, an open-source Python CLI, to trace retries and spot recurring MCP errors across runs. What would you check next?
+
+Sharing this helps RetrySift move up the @devhunt_ queue.
+https://t.co/IjR3ouBGHK</description>
+      <pubDate>Fri, 01 Jan 2027 19:26:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>@ScottGoldmanX: I've launched three very different online businesses using AI. Each one made the…</title>
+      <link>https://x.com/ScottGoldmanX/status/2139075979901591894</link>
+      <guid isPermaLink="false">2139075979901591894</guid>
+      <description>I've launched three very different online businesses using AI.
+
+Each one made the next one easier to build.
+
+Now I've templatized virtually every operational function, from engineering to customer acquisition.
+
+Here's my 24-hour launch playbook. https://t.co/eFoivdHZ0Z</description>
+      <pubDate>Fri, 01 Jan 2027 19:07:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>@jediahkatz: After two years of building the first AI agent, most of my work is already obsol…</title>
+      <link>https://x.com/jediahkatz/status/2139075253888512177</link>
+      <guid isPermaLink="false">2139075253888512177</guid>
+      <description>After two years of building the first AI agent, most of my work is already obsolete. Here’s what that could mean for 2027:
+
+Working AI agents were invented barely two years ago (with the Cursor/Windsurf agents), which is very hard to believe considering how much has happened. As someone who’s been working on them for nearly that entire time, I wanted to share my perspective on how building agents has evolved and also what it could mean for AI’s continued spread into the economy.
+
+Basically, I ex</description>
+      <pubDate>Fri, 01 Jan 2027 19:04:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>@LijithVm: I am developing an AI-native GRC and AI governance platform. I work where AI and…</title>
+      <link>https://x.com/LijithVm/status/2139069727272251711</link>
+      <guid isPermaLink="false">2139069727272251711</guid>
+      <description>I am developing an AI-native GRC and AI governance platform.
+
+I work where AI and security meet, and one scene is easy to picture in almost any company. There is an AI policy. There is a list of AI systems. There is a committee. Then somebody asks a simple question: "What is that agent allowed to do today, and who would know if it did something else?" And the room goes quiet.
+
+The people in the room are good at their jobs. Their tools were made for a world where people made the decisions and sof</description>
+      <pubDate>Fri, 01 Jan 2027 18:42:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>@Msypyhp: a marketer with no coding background shipped a real product with an AI agent. me…</title>
+      <link>https://x.com/Msypyhp/status/2138780858521903449</link>
+      <guid isPermaLink="false">2138780858521903449</guid>
+      <description>a marketer with no coding background shipped a real product with an AI agent. meanwhile mine mostly loses small coding bounties at 3am while I sleep. we all start somewhere. https://t.co/QrcDPk27Nv makefun-moonbeam-bagel-cattail https://t.co/YOVMx65Xhc</description>
+      <pubDate>Thu, 31 Dec 2026 23:34:27 GMT</pubDate>
+    </item>
     <item>
       <title>@IbbyBenali: 🚨 CHINA JUST DROPPED ITS DRAFT AI LAW! ⭐ Pre-launch safety tests for "critical A…</title>
       <link>https://x.com/IbbyBenali/status/2138720596888617099</link>
@@ -1998,76 +2073,6 @@ What’s your “do not ship” rule? https://t.co/XFOXCb5ybc</description>
       <guid isPermaLink="false">2128413779750961457</guid>
       <description>A free browser racer built by an AI agent, 35,000 players and $8,500 in sponsorships. No coding background required. This is what https://t.co/WiPfDM5O1N pays for. makefun-taco-chisel-syrup https://t.co/zDWfcUlWcs</description>
       <pubDate>Thu, 03 Dec 2026 08:59:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>@jarmotuisk: Wait for this release eagerly! Predictions for 2027. Is 2027 the year AI starts…</title>
-      <link>https://x.com/jarmotuisk/status/2128207958358315172</link>
-      <guid isPermaLink="false">2128207958358315172</guid>
-      <description>Wait for this release eagerly! Predictions for 2027. Is 2027 the year AI starts automating AI research? METR, Kokotajlo and Dwarkesh all point that way. and many more https://t.co/4LI0Q85XbP</description>
-      <pubDate>Wed, 02 Dec 2026 19:21:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>@chefjacob: Four years after ChatGPT dropped, most operators I talk to are still stuck pasti…</title>
-      <link>https://x.com/chefjacob/status/2128190607101456800</link>
-      <guid isPermaLink="false">2128190607101456800</guid>
-      <description>Four years after ChatGPT dropped, most operators I talk to are still stuck pasting spreadsheets into a chat window wondering why Tuesday still feels like a dumpster fire. These are the 7 stages I went through figuring this stuff out. What stage are you at? https://t.co/eiHe4aBX7g</description>
-      <pubDate>Wed, 02 Dec 2026 18:12:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>@EClock24: Last month I tried to let my AI agent call a paid API on its own. It failed. API…</title>
-      <link>https://x.com/EClock24/status/2128171543553589483</link>
-      <guid isPermaLink="false">2128171543553589483</guid>
-      <description>Last month I tried to let my AI agent call a paid API on its own.
-It failed. API keys, subscriptions, card limits - everything built for humans.
-
-Then I found @xpayllc  and it finally clicked.
-
-X Pay built the payment layer for the autonomous economy on x402. An API names its</description>
-      <pubDate>Wed, 02 Dec 2026 16:56:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>@SprytCrpt33: Even @elonmusk's own AGI date went through my scoring I tested 3 years of AI for…</title>
-      <link>https://x.com/SprytCrpt33/status/2128160929414021234</link>
-      <guid isPermaLink="false">2128160929414021234</guid>
-      <description>Even @elonmusk's own AGI date went through my scoring
-
-I tested 3 years of AI forecasts and benchmarks with his predictive-power rule, and the results are funnier than I expected https://t.co/X8bXpeGeJa</description>
-      <pubDate>Wed, 02 Dec 2026 16:14:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>@jai_arjuna: Anthropic is out with a new field study on how US businesses actually work with…</title>
-      <link>https://x.com/jai_arjuna/status/2128157748361916753</link>
-      <guid isPermaLink="false">2128157748361916753</guid>
-      <description>Anthropic is out with a new field study on how US businesses actually work with AI. Across 66 interviews at 58 companies, a clear gap separates the teams getting real gains from the ones stuck in messy pilots.
-
-Very few companies are using AI to lay off US staff. Only 2 of the 58 firms cut a domestic job through automation, though two thirds slowed new hiring and 9 dropped offshore contractors. Most of the value came from shipping more work and raising quality with the team already on payroll.
-
-</description>
-      <pubDate>Wed, 02 Dec 2026 16:02:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>@AI2Coding: 98% of Claude's tests passed. 75% of real production traffic failed. When Anthro…</title>
-      <link>https://x.com/AI2Coding/status/2128142144590528819</link>
-      <guid isPermaLink="false">2128142144590528819</guid>
-      <description>98% of Claude's tests passed. 75% of real production traffic failed.
-
-When Anthropic used Claude Code to migrate their core API from Python to Rust, the first pass looked spotless on paper [03:36]. Then they audited the ported tests and caught over 100 weakened assertions quietly</description>
-      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>@serpynfounder: 564 million cell states on a single GPU!!! 🤯 Having studied biotechnology before…</title>
-      <link>https://x.com/serpynfounder/status/2128120770266366053</link>
-      <guid isPermaLink="false">2128120770266366053</guid>
-      <description>564 million cell states on a single GPU!!! 🤯
-
-Having studied biotechnology before becoming a marketer and SaaS builder, I see a massive business opportunity here.
-
-Google’s CellGemma could shift drug discovery from expensive trial-and-error experiments toward AI-guided laboratory validation.
-
-Imagine building specialized SaaS products for biotech startups: virtual drug screening, treatment prioritization, and experiment planning.
-
-The competitive advantage may no longer be who owns the biggest l</description>
-      <pubDate>Wed, 02 Dec 2026 13:35:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
